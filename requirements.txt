@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+asyncpg
+alembic
+crewai
+playwright
+python-dotenv
+pgvector
+sentence-transformers
+apscheduler
+streamlit
+psycopg2-binary
+pandas,
